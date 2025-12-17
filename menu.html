@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Início | Eucaristia: Sacramento da Fé</title>
+    
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #f8f0e3; /* Cor de fundo suave */
+            color: #333;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px; /* Mais largo para o layout de cartões */
+            margin: auto;
+            overflow: hidden;
+            padding: 40px 20px;
+            background: #fff;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        header {
+            background: #8b0000; /* Vermelho escuro/vinho */
+            color: #fff;
+            padding: 20px 0;
+            min-height: 80px;
+            border-bottom: #f2e0c8 3px solid;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+        }
+
+        .welcome-message {
+            margin: 20px 0 40px;
+            font-size: 1.2em;
+            color: #555;
+        }
+
+        /* Estilos do Menu de Cartões */
+        .card-menu {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap; /* Permite quebrar linha em telas menores */
+            gap: 20px; /* Espaço entre os cartões */
+            list-style: none;
+            padding: 0;
+        }
+
+        .card-menu li {
+            width: calc(33.33% - 20px); /* 3 cartões por linha */
+            min-width: 280px; /* Largura mínima para celulares */
+            text-align: center;
+        }
+
+        .card-menu a {
+            text-decoration: none;
+            color: #fff;
+            display: block;
+            height: 200px; /* Altura fixa do cartão */
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+        }
+        
+        .card-menu a:hover {
+            transform: translateY(-5px); /* Efeito de elevação */
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Camada de sobreposição para melhorar a legibilidade do texto */
+        .card-menu a::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5); /* Sombra escura semi-transparente */
+            transition: background 0.3s ease;
+        }
+
+        .card-menu a:hover::before {
+            background: rgba(0, 0, 0, 0.3); /* Sombra um pouco mais clara ao passar o mouse */
+        }
+
+        .card-title {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 10;
+            font-size: 1.5em;
+            font-weight: bold;
+            text-shadow: 0 0 5px rgba(0, 0, 0, 0.8);
+            width: 90%;
+        }
+
+        /* Estilos de Fundo (Simulando Fotos) */
+        /* Nota: Em HTML/CSS local, você precisaria ter as URLs de fotos reais ou usar cores sólidas */
+        
+        #card-oquee {
+            background-image: url('https://via.placeholder.com/600x400/550000/FFFFFF?text=CALICE'); /* Simulação de URL */
+            background-size: cover;
+            background-position: center;
+        }
+
+        #card-historia {
+            background-image: url('https://via.placeholder.com/600x400/808080/FFFFFF?text=ULTIMA+CEIA'); /* Simulação de URL */
+            background-size: cover;
+            background-position: center;
+        }
+
+        #card-milagres {
+            background-image: url('https://via.placeholder.com/600x400/b0c4de/000000?text=CATEDRAL'); /* Simulação de URL */
+            background-size: cover;
+            background-position: center;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #8b0000;
+            color: #fff;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>📖 Eucaristia: Sacramento da Fé</h1>
+    </header>
+
+    <div class="container">
+        <p class="welcome-message">
+            Bem-vindo(a) ao portal de estudo sobre o Corpo de Cristo. Escolha uma seção abaixo para começar a navegar:
+        </p>
+
+        <ul class="card-menu">
+    <li>
+        <a href="index.html" id="card-oquee">
+            <img src="eucaristia.jpg" alt="Ícone O que é a Eucaristia" class="card-icon">
+            <span class="card-title">O que é a Eucaristia?</span>
+        </a>
+    </li>
+    
+    <li>
+        <a href="historiaEucaristia.html" id="card-historia">
+            <img src="eucaristia2.jpg" alt="Ícone A História da Instituição" class="card-icon">
+            <span class="card-title">A História da Eucaristía</span>
+        </a>
+    </li>
+    
+    <li>
+        <a href="milagres.html" id="card-milagres">
+            <img src="milagres.jpg" alt="Ícone Milagres Eucarísticos" class="card-icon">
+            <span class="card-title">Milagres Eucarísticos</span>
+        </a>
+    </li>
+</ul>
+        
+        <p style="margin-top: 50px; font-size: 0.9em; color: #777;">
+            (Nota: Para ver as fotos de fundo, este código usa URLs de imagem de placeholder. Ao colocar o site no ar, substitua-as por fotos reais.)
+        </p>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Portal Eucarístico. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
